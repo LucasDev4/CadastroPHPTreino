@@ -1,0 +1,69 @@
+body {
+    font-family:Arial;
+    background: #f4f4f4;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+form {
+    width: 500px;
+    margin:50px auto;
+    padding:20px;
+    background:white;
+    padding: 20px;
+    border-radius:10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 2px 4px 10px rgb(0, 0, 0, 0.1);
+}
+.containerClose{
+    display: none;
+    height: 0;
+}
+
+input,button {
+    width:80%;
+    padding:10px;
+    margin-top:10px;
+}
+.erroTitle{
+    color: rgb(255, 65, 65);
+}
+
+.erro{
+    color: red;
+    font-size: 14px;
+}
+
+.input-erro {
+    border:1px solid red;
+}
+.sucess{
+    color: green;
+    font-size: 32px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.sucess button{
+    border: none;
+    background-color: white;
+    font-size: 14px;
+    box-shadow: 2px 4px 10px rgb(0, 0, 0, 0.1);
+    border-radius: 8px;
+    height: 40px;   
+    transition: 0.3s ease;
+    width: 200px;
+}
+.sucess button:hover{
+    transform: translateY(-5px);
+}
